@@ -1,0 +1,44 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #F9F8F8;
+  background-color: #1D1E20;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a:hover {
+  color: #B91372;
+}
+
+body {
+  margin: 0;
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+}
+
+
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #1D1E20;
+    background-color: #F9F8F8;
+  }
+  a:hover {
+    color: #F7B538;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
